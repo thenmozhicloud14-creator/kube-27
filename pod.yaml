@@ -1,3 +1,4 @@
+
 apiVersion: v1
 kind: Service
 metadata:
@@ -10,6 +11,8 @@ spec:
     - name: http
       protocol: TCP
       port: 80
+      targetPort: 80
+
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -27,5 +30,7 @@ spec:
     spec:
       containers:
         - name: hello
-          image: thenmozhij/newimage:latest
+          image: DOCKER_IMAGE
           imagePullPolicy: Always
+          ports:
+            - containerPort: 80
