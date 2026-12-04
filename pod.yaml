@@ -27,5 +27,5 @@ spec:
     spec:
       containers:
         - name: hello
-          image: iammithran/newimage:latest
-          imagePullPolicy: Alwaysx
+          image: thenmozhij/newimage:latest
+          imagePullPolicy: Always
